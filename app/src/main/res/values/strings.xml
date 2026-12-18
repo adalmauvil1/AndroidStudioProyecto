@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">IruñaRockFestival</string>
+    <string name="name">TuNombre</string>
+    <string name="inicio">Inicio</string>
+    <string name="artistas">Artistas</string>
+    <string name="horarios">Horarios</string>
+    <string name="entradas">Entradas</string>
+</resources>
